@@ -22,6 +22,8 @@
   * John fait-il plus d’achats en ligne ou en magasin ?
   * Quel jour de la semaine John dépense-t-il le plus ?
   * Quelle est l'évolution du solde du compte bancaire de John ?
-* Remplissage du [document de suivi|https://docs.google.com/spreadsheets/d/1kfIWcXo1O66NmMiAG46p2PEDRUoMo3EK9N1BI2Tdjco] : numéro du groupe, description du sujet, jeu de données, questions auxquelles on souhaiterait répondre, nombre d'étudiants : _à distance_
+* Remplissage du [document de suivi](https://docs.google.com/spreadsheets/d/1kfIWcXo1O66NmMiAG46p2PEDRUoMo3EK9N1BI2Tdjco) : numéro du groupe, description du sujet, jeu de données, questions auxquelles on souhaiterait répondre, nombre d'étudiants : _à distance_
 
 ## Difficultés rencontrées
+* Difficultés à télécharger les données bancaires : l'opération échouait sans raison => test ultérieur sur un autre téléphone
+* Toutes les données ne sont pas catégorisées automatiquement : il faut donner une catégorie manuellement à certaines
