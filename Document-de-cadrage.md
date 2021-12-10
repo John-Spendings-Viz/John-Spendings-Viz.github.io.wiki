@@ -4,7 +4,7 @@ afin de pouvoir proposer nos pistes de conceptions et nos visualisations souhait
 # Quel est le problème abordé / à quel besoin répondez-vous ?
 
 Le problème abordé traite **des dépenses d'un étudiant** de notre groupe,
-qui restera anonyme (on appellera John). Le besoin en question est de 
+qui restera anonyme (on l'appellera John). Le besoin en question est de 
 connaître les dépenses les plus fréquentes et onéreuses, afin de permettre
 à l'étudiant d'**optimiser son budget**.
 
