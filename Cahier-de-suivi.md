@@ -27,3 +27,7 @@
 ## Difficultés rencontrées
 * Difficultés à **télécharger les données bancaires** : l'opération échouait sans raison => test ultérieur sur un autre téléphone
 * **Toutes les données ne sont pas catégorisées automatiquement** : il faut donner une catégorie manuellement à certaines
+
+# 23/11/21 - 01/12/21 [phase de découverte du projet]
+## Tâches réalisées
+## Difficultés rencontrées
