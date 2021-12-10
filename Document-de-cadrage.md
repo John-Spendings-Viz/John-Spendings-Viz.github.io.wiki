@@ -106,4 +106,6 @@ l'implémentation en D3).
 ### Comparaison des dépenses de John avec la moyenne des étudiants (Version 1)
 ![esquisse 1](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/blob/main/conception/esquisses/bestof/esquisse_1.jpg)
 ### Comparaison des dépenses de John avec la moyenne des étudiants (Version 2)
-![esquisse 1](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/blob/main/conception/esquisses/bestof/esquisse_2.jpg)
+![esquisse 2](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/blob/main/conception/esquisses/bestof/esquisse_2.jpg)
+### Evolution des dépense de John par rapport à la moyenne annuelle
+![esquisse 3](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/blob/main/conception/esquisses/bestof/esquisse_3.jpg)
