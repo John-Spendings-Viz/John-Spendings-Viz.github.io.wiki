@@ -7,7 +7,7 @@
   * paris sportifs
   * covid-19  
 
-=> Choix du thème des dépenses quotidiennes, hebdomaires, etc
+=> Choix du thème des **dépenses quotidiennes, hebdomaires, etc**
 * **Analyse individuelle d'une visualisation différente** répondant au thème choisi (dépenses d'une personne) : description et encodage des données, interactions et critique de la représentation : _à distance_
 * **Brainstorming sur le choix des données** : _à distance_
   * quelles données prendre ? _données bancaires d'un membre de l'équipe (anonyme)_
