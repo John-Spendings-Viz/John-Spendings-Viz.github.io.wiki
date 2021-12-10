@@ -45,30 +45,42 @@ vraies données afin de rendre notre **visualisation la plus réaliste possible*
 # Travaux important liés au projet
 Nous avons consulté des visualisations qui utilisent des **données de dépenses personnelles**:
 
-I. [Expenses Visualization App (expensor_personal)](https://github.com/villoro/expensor_personal) </br>
+I. [Expenses Visualization App (expensor_personal)](https://github.com/villoro/expensor_personal)
+
 Elle utilise des **données sur les finances personnelles** telles que
-les dépenses, les revenus, les liquidités, les investissements... </br>
+les dépenses, les revenus, les liquidités, les investissements...
+
 Cette visualisation réalisée principalement avec des **histogrammes, des head map et des courbes**,
-est **bien structurée** dans l'ensemble mais **pas très explicite**. </br>
+est **bien structurée** dans l'ensemble mais **pas très explicite**.
+
 Elle est **intéressante** dans le sens où elle révèle **les écarts existants entre dépenses - revenus - investissements**.
+
 Elle pourrait donc nous inspirer en vue de répondre au mieux à notre problématique **d'optimisation pour John**.
 
 
-II. [Finflow](https://github.com/Millais/Finflow) </br>
-Cette visualisation reprend **le même type de jeu de données** que la précédente. </br>
-Elle révèle assez bien les **proportions de dépenses** (dans quelles **catégories** les dépenses sont **les plus importantes**),.</br>
+II. [Finflow](https://github.com/Millais/Finflow)
+
+Cette visualisation reprend **le même type de jeu de données** que la précédente.
+
+Elle révèle assez bien les **proportions de dépenses** (dans quelles **catégories** les dépenses sont **les plus importantes**),.
+
 En sus, les visualisations sont aussi effectuées en **fonctions des mois**, ce qui nous intéresse éventuellement puisque nous 
-pouvons ainsi **controller le types de dépenses** effectués **par mois** toujours dans le but de répondre à notre problématique. </br>
+pouvons ainsi **controller le types de dépenses** effectués **par mois** toujours dans le but de répondre à notre problématique. 
+
 Nous restons par contre sur notre **fin concernant le type de visualisations utilisé** dans ce projet. Il peut être assez
 **compliqué à comprendre**. 
 
 
-III. [Personal Expenditure Data Visualization](https://www.behance.net/gallery/66213325/Personal-Expenditure-Data-Visualization) </br>
-Ce projet propose plusieurs visualisations, représentant les **données personnelles d'un homme vivant en Inde.** </br>
+III. [Personal Expenditure Data Visualization](https://www.behance.net/gallery/66213325/Personal-Expenditure-Data-Visualization)
+
+Ce projet propose plusieurs visualisations, représentant les **données personnelles d'un homme vivant en Inde.**
+
 On peut distinguer différents types de visualisation tels que des **histogrammes** représentant le nombre de dépenses par catégories, des **courbes** pour
-estimer le solde du compte ou des **TreeMaps** des dépenses par catégories. </br>
+estimer le solde du compte ou des **TreeMaps** des dépenses par catégories.
+
 Ce travail est plutôt intéressant par rapport à notre projet car il nous propose différents types
-de visualisations, et peut nous donner une idée de **ce qu'il est possible de représenter**. </br>
+de visualisations, et peut nous donner une idée de **ce qu'il est possible de représenter**.
+
 Néanmoins, on peut reprocher d'avoir quelques **problèmes de visualisation**, comme des étiquettes sur l'axe horizontal
 trop proches sur la figure "Bank Balance Chart", ou avoir un **manque de contexte** pour certaines visualisations.
 
