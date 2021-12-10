@@ -50,7 +50,7 @@ I. [Expenses Visualization App (expensor_personal)](https://github.com/villoro/e
 Elle utilise des **données sur les finances personnelles** telles que
 les dépenses, les revenus, les liquidités, les investissements...
 
-Cette visualisation réalisée principalement avec des **histogrammes, des head map et des courbes**,
+Cette visualisation est réalisée principalement avec des **histogrammes, des head map et des courbes**,
 est **bien structurée** dans l'ensemble mais **pas très explicite**.
 
 Elle est **intéressante** dans le sens où elle révèle **les écarts existants entre dépenses - revenus - investissements**.
@@ -64,10 +64,10 @@ Cette visualisation reprend **le même type de jeu de données** que la précéd
 
 Elle révèle assez bien les **proportions de dépenses** (dans quelles **catégories** les dépenses sont **les plus importantes**),.
 
-En sus, les visualisations sont aussi effectuées en **fonctions des mois**, ce qui nous intéresse éventuellement puisque nous 
-pouvons ainsi **controller le types de dépenses** effectués **par mois** toujours dans le but de répondre à notre problématique. 
+En sus, les visualisations sont aussi effectuées en **fonction des mois**, ce qui nous intéresse éventuellement puisque nous 
+pouvons ainsi **controller le types de dépenses** effectuées **par mois** toujours dans le but de répondre à notre problématique. 
 
-Nous restons par contre sur notre **fin concernant le type de visualisations utilisé** dans ce projet. Il peut être assez
+Nous restons par contre sur notre **faim concernant le type de visualisations utilisée** dans ce projet. Il peut être assez
 **compliqué à comprendre**. 
 
 
