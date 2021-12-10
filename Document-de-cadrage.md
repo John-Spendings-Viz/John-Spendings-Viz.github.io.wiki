@@ -103,4 +103,7 @@ l'implémentation en D3).
 # Scan des esquisses finales
 
 ## Premières esquisses (10/12/2021)
+### Comparaison des dépenses de John avec la moyenne des étudiants (Version 1)
 ![esquisse 1](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/blob/main/conception/esquisses/bestof/esquisse_1.jpg)
+### Comparaison des dépenses de John avec la moyenne des étudiants (Version 2)
+![esquisse 1](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/blob/main/conception/esquisses/bestof/esquisse_2.jpg)
