@@ -9,12 +9,12 @@ Groupe sur lequel porte la relecture : 7
 Document de cadrage du groupe relu : [https://github.com/Chaimaa3o9a/DataViz/wiki](https://github.com/Chaimaa3o9a/DataViz/wiki)
 
 # Problème
-## Reformuler le problème tel que vous l'avez compris (2/3 phrases maximum).
+## Reformuler le problème tel que vous l'avez compris (2/3 phrases maximum)
 Nous avons compris que le groupe souhaitait étudier la répartition de la consommation des données mobiles entre les différentes applications d’un smartphone, ainsi que l’évolution de cette consommation au cours de la journée. 
 
 /!\ : Le document de cadrage traite aussi du temps passé sur chaque application ; cependant, temps d’utilisation et consommation de données mobiles ne sont pas forcément corrélés : on peut passer par exemple 1/2h sur l’application “Notes” du téléphone pour faire sa liste de courses et seulement 5 minutes sur l’application YouTube, mais on aura consommé davantage de données sur Youtube que sur l’application Notes.
 
-## Clarifier si le problème vous semble valide. Si oui proposer une direction en particulier qui vous semble intéressante à creuser, si non proposer une alternative réaliste (même données / même contexte global).
+## Clarifier si le problème vous semble valide. Si oui proposer une direction en particulier qui vous semble intéressante à creuser, si non proposer une alternative réaliste (même données / même contexte global)
 
 Oui, cependant, dans un premier temps, il faudrait vous concentrer uniquement sur la répartition des données en fonction de chaque application, sans regarder selon un axe temporel.
 
@@ -40,7 +40,7 @@ En outre, le design du site est attirant.
 Enfin, le groupe a ajouté de l’interactivité sur la visualisation : on peut choisir les données utilisées pour chaque visualisation.
 
 # Proposition
-## Expliquer ce que vous aimez (3 phrases).
+## Expliquer ce que vous aimez (3 phrases)
 - Le fait que l’on regarde par application car on ne consomme pas autant de données mobiles sur YouTube que sur l’application Notes
 - Le fait que vous ayez plusieurs objectifs : vous montrez l’évolution de l’utilisation des données mobiles au cours de la journée, ainsi que la répartition en fonction de l’application donnée. Cela peut donner lieu à des visualisations intéressantes.
 Expliquer ce que vous auriez fait différemment (3 suggestions).
@@ -50,7 +50,7 @@ Expliquer ce que vous auriez fait différemment (3 suggestions).
 -  Sur la deuxième esquisse, l’axe horizontal n’est pas utilisé : est-ce un axe temporel ? y a t’il un autre rectangle pour l’autre membre du groupe ? Si l’axe horizontal n’est pas utilisé, autant avoir un rectangle par application (sous forme d'histogramme) ?
 - Nous nous serions davantage appuyés sur d’autres visualisations existantes, car la visualisation proposée dans ”Travaux importants liés au projet” s’éloigne un peu de la problématique. 
 
-## Expliquer ce que vous aimeriez voir (3 suggestions).
+## Expliquer ce que vous aimeriez voir (3 suggestions)
 - Sur les deux esquisses, il faudrait ajouter un titre, et préciser les interactions possibles de l’utilisateur (clic de souris, survol de souris…)
 - Il serait intéressant de séparer l’utilisation des données mobiles en premier-plan de celles utilisées en arrière-plan (voir le projet n°2 dans « État de l’art »).
 - Comme vous utilisez les données d’au moins 2 personnes différentes, il serait intéressant de voir comment vous juxtaposez les données des 2 membres du groupe : quelle représentation utiliserez-vous ? ajouterez-vous des options pour choisir une personne en particulier ?
