@@ -65,13 +65,18 @@ N/A
   * Quelles données avez-vous ? _On a les données bancaires de John sur 3 ans (1er janvier 2019 - décembre 2021) sous forme de fichier csv avec comme attributs : libellé (nom de l’opération), date, montant (€), catégorie, mode de paiement._
   * Quelles données souhaiteriez-vous ? _On souhaiterait avoir les données nationales (données d’enquêtes récentes sur les dépenses des étudiants / de l’ensemble des Français) moyennées sur 1 an (1 mois idéalement) par catégorie de dépenses_.
   * Quelles données pouvez-vous créer / simuler ? _Si besoin, on peut simuler les données nationales : il suffit de générer des moyennes de dépenses par mois et par catégorie. De même, c’est un peu plus compliqué, mais on pourrait simuler les données personnelles de John._
-* **Vote** pour choisir la meilleure esquisse parmi les [esquisses précédentes](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/tree/main/conception/esquisses) :  
-<div align="center">
+* **Vote** pour choisir la meilleure esquisse parmi les [esquisses précédentes](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/tree/main/conception/esquisses) : _à distance_
 ![](https://raw.githubusercontent.com/John-Spendings-Viz/John-Spendings-Viz.github.io/main/conception/esquisses/aurelien/esquisse4.png)
-![](https://raw.githubusercontent.com/John-Spendings-Viz/John-Spendings-Viz.github.io/main/conception/esquisses/aurelien/esquisse2.png)
-</div>
+![](https://raw.githubusercontent.com/John-Spendings-Viz/John-Spendings-Viz.github.io/main/conception/esquisses/aurelien/esquisse2.png)  
+Nous avons choisi de fusionner ces 2 esquisses, comme nous le verrons un peu plus bas.  
+Ces 2 visualisations nous ont permis d'isoler la **problématique suivante** : *Comment optimiser les dépenses de John ?*
 
-
-Nous avions aussi hésité sur
+Nous avions aussi hésité à prendre l'esquisse suivante. Cependant, nous avons trouvé que le treemap était plus parlant.
+<img src="https://raw.githubusercontent.com/John-Spendings-Viz/John-Spendings-Viz.github.io/main/conception/esquisses/yann/esquisses_Yann%20(4).jpg" width="50%" />
+* **[Crazy 8s](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/tree/main/conception/crazy8s)** : Brainstorming individuel (20 minutes) afin de créer au maximum 8 variantes différentes, dessinées sur 2 feuilles A4 pliées en 4, des 2 visualisations précédentes, puis vote des 3 meilleures idées et mise au propre (voir ci-après) : _à distance_ 
+<img src="https://raw.githubusercontent.com/John-Spendings-Viz/John-Spendings-Viz.github.io/main/conception/esquisses/bestof/esquisse_1.jpg" width="50%" />
+<img src="https://raw.githubusercontent.com/John-Spendings-Viz/John-Spendings-Viz.github.io/main/conception/esquisses/bestof/esquisse_2.jpg" width="50%" />
+Voici le graphique qui apparaît quand on clique sur une catégorie du treemap (voir esquisses ci-dessus) : 
+<img src="https://raw.githubusercontent.com/John-Spendings-Viz/John-Spendings-Viz.github.io/main/conception/esquisses/bestof/esquisse_3.jpg" width="50%" />
 
 ## Difficultés rencontrées
