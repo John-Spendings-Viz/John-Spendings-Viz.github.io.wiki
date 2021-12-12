@@ -39,3 +39,25 @@
 # 02/12/21 - 09/12/21
 
 N/A
+
+# 10/12/21 - 13/12/21 [phases de découverte et de définition du projet]
+## Tâches réalisées
+* **Fin de la mise en commun des questions en « Comment pourrait-on... »** et **regroupement des questions similaires**, puis **vote** (5 minutes) afin d'élire la meilleure question sur laquelle on se concentrera par la suite : _à distance_
+  * Les différentes périodes de l’année (Noël, etc) ont-elles un impact sur les dépenses de John ?
+  * Quelles sont les dépenses principales de John (toutes catégories confondues) ?
+  * Dans quelle catégorie John dépense-t-il le plus ?
+  * Dans quelle catégorie John dépense-t-il plus que la **moyenne** (croisement avec des données nationales) ?
+  * Quelles dépenses sont régulières ? lesquelles varient beaucoup (impact d’un déménagement) ?
+  * Y a-t-il plus de dépenses obligatoires (loyer, etc) ou non-obligatoires (loisirs, etc) ?
+  * À partir de tout ça, peut-on déduire des optimisations pour John, afin de l'aider à mieux contrôler ses dépenses ?
+  * Comment le solde du compte de John évolue-t-il au cours de l'année ?
+  * Quels moyens de paiement John utilise-t-il le plus ?
+  * Quelle est l'évolution des dépenses de John au fil du temps ?
+  * John dépense-t-il plus que ses revenus ?
+  * Quelles sont les périodes de l'année pendant lesquelles John est dans le rouge ?
+  * Quelle est l'évolution du nombre d'achats par mois ?
+  * John fait-il plus d'achats en ligne ou en magasin ?
+  * Quel jour de la semaine John dépense-t-il le plus ?
+
+## Difficultés rencontrées
+
