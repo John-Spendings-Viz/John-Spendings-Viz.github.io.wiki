@@ -75,7 +75,7 @@ Nous avions aussi hésité à prendre l'esquisse suivante. Cependant, nous avons
 <img src="https://raw.githubusercontent.com/John-Spendings-Viz/John-Spendings-Viz.github.io/main/conception/esquisses/yann/esquisses_Yann%20(4).jpg" width="50%" />
 * **[Crazy 8s](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/tree/main/conception/crazy8s)** : Brainstorming individuel (20 minutes) afin de créer au maximum 8 variantes différentes, dessinées sur 2 feuilles A4 pliées en 4, des 2 visualisations précédentes, puis vote des 3 meilleures idées et mise au propre (voir ci-après) : _à distance_ 
 <img src="https://raw.githubusercontent.com/John-Spendings-Viz/John-Spendings-Viz.github.io/main/conception/esquisses/bestof/esquisse_1.jpg" width="50%" />
-<img src="https://raw.githubusercontent.com/John-Spendings-Viz/John-Spendings-Viz.github.io/main/conception/esquisses/bestof/esquisse_2.jpg" width="50%" />
+<img src="https://raw.githubusercontent.com/John-Spendings-Viz/John-Spendings-Viz.github.io/main/conception/esquisses/bestof/esquisse_2.jpg" width="50%" /><br />
 Voici le graphique qui apparaît quand on clique sur une catégorie du treemap (voir esquisses ci-dessus) : 
 <img src="https://raw.githubusercontent.com/John-Spendings-Viz/John-Spendings-Viz.github.io/main/conception/esquisses/bestof/esquisse_3.jpg" width="50%" />
 
