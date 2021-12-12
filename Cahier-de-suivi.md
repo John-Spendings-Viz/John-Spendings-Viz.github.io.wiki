@@ -5,7 +5,7 @@
   * dépenses quotidiennes, hebdomaires, etc (courses, café à la fac, ...) 
   * utilisation du téléphone
   * paris sportifs
-  * covid-19  
+  * covid-19
 
 => Choix du thème des **dépenses quotidiennes, hebdomaires, etc**
 * **Analyse individuelle d'une visualisation différente** répondant au thème choisi (dépenses d'une personne) : description et encodage des données, interactions et critique de la représentation : _à distance_
@@ -51,13 +51,20 @@ N/A
   * Y a-t-il plus de dépenses obligatoires (loyer, etc) ou non-obligatoires (loisirs, etc) ?
   * À partir de tout ça, peut-on déduire des optimisations pour John, afin de l'aider à mieux contrôler ses dépenses ?
   * Comment le solde du compte de John évolue-t-il au cours de l'année ?
-  * Quels moyens de paiement John utilise-t-il le plus ?
   * Quelle est l'évolution des dépenses de John au fil du temps ?
+  * Quel jour de la semaine John dépense-t-il le plus ?
+  * Quels moyens de paiement John utilise-t-il le plus ?
   * John dépense-t-il plus que ses revenus ?
   * Quelles sont les périodes de l'année pendant lesquelles John est dans le rouge ?
   * Quelle est l'évolution du nombre d'achats par mois ?
   * John fait-il plus d'achats en ligne ou en magasin ?
-  * Quel jour de la semaine John dépense-t-il le plus ?
+
+=> Question sélectionnée : **Dans quelle catégorie John dépense-t-il plus que la moyenne (croisement avec des données nationales) ?**
+* **[Esquisses de plusieurs visualisations](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/tree/main/conception/esquisses)** pour répondre à cette problématique : _à distance_ (20 minutes)
+* **Esquisse des données** : _à distance_ (15 minutes)
+  * Quelles données avez-vous ? _On a les données bancaires de John sur 3 ans (1er janvier 2019 - décembre 2021) sous forme de fichier csv avec comme attributs :** libellé (nom de l’opération), date, montant (€), catégorie, mode de paiement._
+  * Quelles données souhaiteriez-vous ? _On souhaiterait avoir les données nationales (données d’enquêtes récentes sur les dépenses des étudiants / de l’ensemble des Français) moyennées sur 1 an (1 mois idéalement) par catégorie de dépenses_.
+  * Quelles données pouvez-vous créer / simuler ? _Si besoin, on peut simuler les données nationales : il suffit de générer des moyennes de dépenses par mois et par catégorie. De même, c’est un peu plus compliqué, mais on pourrait simuler les données personnelles de John._
+
 
 ## Difficultés rencontrées
-
