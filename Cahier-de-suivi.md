@@ -89,6 +89,9 @@ Voici le graphique qui apparaît quand on clique sur une catégorie du treemap (
 * **Rassemblement des différentes esquisses** dans un dossier « [conception](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/tree/main/conception) » du dépôt GitHub : _à distance_
 * **Rédaction du carnet de suivi** (journal de bord que vous lisez actuellement) avec le travail effectué jusqu'à présent (Yann) : _à distance_
 * **Rédaction du [document de cadrage](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/wiki/Document-de-cadrage)** (document qui définit le cadre du projet) (Aurélien et Dane), puis envoi d'un e-mail au prof pour dire que la rédaction du document de cadrage est terminée (car on était en retard de quelques jours) : _à distance_
+* **Rédaction de la [peer-review](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/wiki/Peer-review-du-groupe-7-(consommation-des-donn%C3%A9es-mobiles)) du groupe 7** (consommation des données mobiles) : _à distance_
 * **Remplissage du [document de suivi](https://docs.google.com/spreadsheets/d/1kfIWcXo1O66NmMiAG46p2PEDRUoMo3EK9N1BI2Tdjco)** : liens du dépôt GitHub du projet, du site GitHub Pages, du document de cadrage, de la peer-review du groupe 7 (Yohan et Yann) : _à distance_
 
 ## Difficultés rencontrées
+* **Le projet demande beaucoup d'investissement personnel**, ce qui est compliqué avec les projets des autres matières.
+* **Difficulté à trouver des créneaux communs** pour faire les tâches qui doivent mobiliser toute l'équipe (les crazy 8s, etc) ou les réunions de groupe
