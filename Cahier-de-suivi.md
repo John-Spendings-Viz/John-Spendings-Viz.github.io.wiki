@@ -9,12 +9,12 @@
 
 => Choix du thème des **dépenses quotidiennes, hebdomaires, etc**
 * **Analyse individuelle d'une visualisation différente** répondant au thème choisi (dépenses d'une personne) : description et encodage des données, interactions et critique de la représentation : _à distance_
-* **Brainstorming sur le choix des données** : _à distance_
+* **Brainstorming collectif sur le choix des données** : _à distance_
   * quelles données prendre ? _données bancaires d'un membre de l'équipe (anonyme)_
   * sur quelle période de temps ? _3 années civiles_
   * quels attributs sélectionner ? _catégorie, date, montant, mode de paiement_
   * comment les récupérer ? _via l'application pour téléphone correspondant à la banque du membre en question (fichier csv avec catégorisation automatique (loyer, courses, ...) des différentes opérations)_ 
-* **Brainstorming sur le thème choisi** afin d'isoler des questions auxquelles on souhaiterait répondre à travers notre visualisation (partie réalisée avant l'activité des "How might we..." qu'on ne savait pas que l'on ferait plus tard) : _à distance_
+* **Brainstorming collectif sur le thème choisi** afin d'isoler des questions auxquelles on souhaiterait répondre à travers notre visualisation (partie réalisée avant l'activité des "How might we..." qu'on ne savait pas que l'on ferait plus tard) : _à distance_
   * À quelle période de l’année John fait-il le plus / le moins de dépenses ?
   * Quel place dans le budget de John les dépenses obligatoires (loyer, nourriture, abonnement téléphone, …) occupent-elles ? Quelles sont les plus grandes dépenses de John (catégories et proportions à l'intérieur de chaque sous-catégorie) ? 
   * Quel est le moyen de paiement le plus utilisé par John ?
@@ -26,8 +26,16 @@
 
 ## Difficultés rencontrées
 * Difficultés à **télécharger les données bancaires** : l'opération échouait sans raison => test ultérieur sur un autre téléphone
-* **Toutes les données ne sont pas catégorisées automatiquement** : il faut donner une catégorie manuellement à certaines
+* **Toutes les données ne sont pas catégorisées automatiquement** : il faut parfois sélectionner nous-mêmes une catégorie
 
 # 23/11/21 - 01/12/21 [phase de découverte du projet]
 ## Tâches réalisées
+* **Brainstorming individuel afin de produire 5 questions commençant par « Comment pourrait-on... »** pour nous aider à préciser le sujet choisi (les dépenses personnelles quotidiennes, hebdomadaires, etc) : _en cours_ (15 minutes)
+* **Début de la phase de mise en commun** des questions : _en cours_
+
 ## Difficultés rencontrées
+* **Séance un peu courte** pour faire tout ce qui était prévu par le prof : on devra continuer à un autre moment
+
+# 02/12/21 - 09/12/21
+
+N/A
