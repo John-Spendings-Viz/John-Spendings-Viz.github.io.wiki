@@ -62,7 +62,7 @@ N/A
 => Question sélectionnée : **Dans quelle catégorie John dépense-t-il plus que la moyenne (croisement avec des données nationales) ?**
 * **[Esquisses de plusieurs visualisations](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/tree/main/conception/esquisses)** pour répondre à cette problématique : _à distance_ (20 minutes)
 * **Esquisse des données** : _à distance_ (15 minutes)
-  * Quelles données avez-vous ? _On a les données bancaires de John sur 3 ans (1er janvier 2019 - décembre 2021) sous forme de fichier csv avec comme attributs :** libellé (nom de l’opération), date, montant (€), catégorie, mode de paiement._
+  * Quelles données avez-vous ? _On a les données bancaires de John sur 3 ans (1er janvier 2019 - décembre 2021) sous forme de fichier csv avec comme attributs : libellé (nom de l’opération), date, montant (€), catégorie, mode de paiement._
   * Quelles données souhaiteriez-vous ? _On souhaiterait avoir les données nationales (données d’enquêtes récentes sur les dépenses des étudiants / de l’ensemble des Français) moyennées sur 1 an (1 mois idéalement) par catégorie de dépenses_.
   * Quelles données pouvez-vous créer / simuler ? _Si besoin, on peut simuler les données nationales : il suffit de générer des moyennes de dépenses par mois et par catégorie. De même, c’est un peu plus compliqué, mais on pourrait simuler les données personnelles de John._
 
