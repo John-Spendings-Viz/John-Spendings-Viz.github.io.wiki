@@ -43,10 +43,11 @@ Enfin, le groupe a ajouté de l’interactivité sur la visualisation : on peut 
 ## Expliquer ce que vous aimez (3 phrases)
 - Le fait que l’on regarde par application car on ne consomme pas autant de données mobiles sur YouTube que sur l’application Notes
 - Le fait que vous ayez plusieurs objectifs : vous montrez l’évolution de l’utilisation des données mobiles au cours de la journée, ainsi que la répartition en fonction de l’application donnée. Cela peut donner lieu à des visualisations intéressantes.
-Expliquer ce que vous auriez fait différemment (3 suggestions).
+
+## Expliquer ce que vous auriez fait différemment (3 suggestions).
 - Sur la première esquisse, vous choisissez une représentation continue (courbe) pour seulement 3 points : nous aurions soit :
-- Augmenté le nombre de points (1 par demi-heure sur toute la journée)
-- Choisi une représentation en histogramme par exemple (par tranches d’heures)
+  - Augmenté le nombre de points (1 par demi-heure sur toute la journée)
+  - Choisi une représentation en histogramme par exemple (par tranches d’heures)
 -  Sur la deuxième esquisse, l’axe horizontal n’est pas utilisé : est-ce un axe temporel ? y a t’il un autre rectangle pour l’autre membre du groupe ? Si l’axe horizontal n’est pas utilisé, autant avoir un rectangle par application (sous forme d'histogramme) ?
 - Nous nous serions davantage appuyés sur d’autres visualisations existantes, car la visualisation proposée dans ”Travaux importants liés au projet” s’éloigne un peu de la problématique. 
 
