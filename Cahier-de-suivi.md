@@ -1,3 +1,4 @@
+Test BR  
 # 16/11/21 - 22/11/21 [début du projet]
 ## Tâches réalisées
 * **Constitution de l'équipe** (par affinité et en essayant de ne prendre que des personnes du master IA et de Polytech afin de limiter les conflits d'emploi du temps) : _en cours_
