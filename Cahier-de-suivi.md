@@ -67,7 +67,7 @@ N/A
   * Quelles données avez-vous ? _On a les données bancaires de John sur 3 ans (1er janvier 2019 - décembre 2021) sous forme de fichier csv avec comme attributs : libellé (nom de l’opération), date, montant (€), catégorie, mode de paiement._
   * Quelles données souhaiteriez-vous ? _On souhaiterait avoir les données nationales (données d’enquêtes récentes sur les dépenses des étudiants / de l’ensemble des Français) moyennées sur 1 an (1 mois idéalement) par catégorie de dépenses_.
   * Quelles données pouvez-vous créer / simuler ? _Si besoin, on peut simuler les données nationales : il suffit de générer des moyennes de dépenses par mois et par catégorie. De même, c’est un peu plus compliqué, mais on pourrait simuler les données personnelles de John._
-* **Vote** pour choisir la meilleure esquisse parmi les [esquisses précédentes](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/tree/main/conception/esquisses) : _à distance_
+* **Vote** pour choisir la meilleure esquisse parmi les [esquisses précédentes](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/tree/main/conception/esquisses) : _à distance_  
 ![](https://raw.githubusercontent.com/John-Spendings-Viz/John-Spendings-Viz.github.io/main/conception/esquisses/aurelien/esquisse4.png)
 ![](https://raw.githubusercontent.com/John-Spendings-Viz/John-Spendings-Viz.github.io/main/conception/esquisses/aurelien/esquisse2.png)  
 Nous avons choisi de fusionner ces 2 esquisses, comme nous le verrons un peu plus bas.  
@@ -75,17 +75,20 @@ Ces 2 visualisations nous ont permis d'isoler la **problématique suivante** : *
 
 Nous avions aussi hésité à prendre l'esquisse suivante. Cependant, nous avons trouvé que le treemap était plus parlant.
 <img src="https://raw.githubusercontent.com/John-Spendings-Viz/John-Spendings-Viz.github.io/main/conception/esquisses/yann/esquisses_Yann%20(4).jpg" width="50%" />
-* **[Crazy 8s](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/tree/main/conception/crazy8s)** : Brainstorming individuel (20 minutes) afin de créer au maximum 8 variantes différentes, dessinées sur 2 feuilles A4 pliées en 4, des 2 visualisations précédentes, puis vote des 2 meilleures idées et mise au propre par Yohan (voir ci-après) : _à distance_ 
-<img src="https://raw.githubusercontent.com/John-Spendings-Viz/John-Spendings-Viz.github.io/main/conception/esquisses/bestof/esquisse_1.jpg" width="50%" />
-<img src="https://raw.githubusercontent.com/John-Spendings-Viz/John-Spendings-Viz.github.io/main/conception/esquisses/bestof/esquisse_2.jpg" width="50%" /><br />
-Voici le graphique qui apparaît quand on clique sur une catégorie du treemap (voir esquisses ci-dessus) : 
+* **[Crazy 8s](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/tree/main/conception/crazy8s)** : Brainstorming individuel (20 minutes) afin de créer au maximum 8 variantes différentes, dessinées sur 2 feuilles A4 pliées en 4, des 2 visualisations précédentes, puis vote des 2 meilleures idées et mise au propre par Yohan (voir ci-après) : _à distance_<br /><br />
+**Comparaison des dépenses de John avec la moyenne des étudiants (Version 1)**<br />
+<img src="https://raw.githubusercontent.com/John-Spendings-Viz/John-Spendings-Viz.github.io/main/conception/esquisses/bestof/esquisse_1.jpg" width="50%" /><br /><br />
+**Comparaison des dépenses de John avec la moyenne des étudiants (Version 2)**<br />
+<img src="https://raw.githubusercontent.com/John-Spendings-Viz/John-Spendings-Viz.github.io/main/conception/esquisses/bestof/esquisse_2.jpg" width="50%" /><br /><br />
+Voici le graphique qui apparaît quand on clique sur une catégorie du treemap (voir esquisses ci-dessus) :<br />
+**Evolution des dépenses de John par rapport à la moyenne annuelle**<br />
 <img src="https://raw.githubusercontent.com/John-Spendings-Viz/John-Spendings-Viz.github.io/main/conception/esquisses/bestof/esquisse_3.jpg" width="50%" /><br />
 
 * **Création d'une organisation GitHub** afin d'avoir une URL GitHub Pages plus « jolie » : _à distance_
 * **Création du dépôt GitHub** pour héberger le [wiki](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/wiki), le travail réalisé en commun et les GitHub Pages, puis création d'une première page « [index.html](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/blob/main/index.html) » afin d'avoir un avertissement de « work in progress » (Yohan) : _à distance_
 * **Rassemblement des différentes esquisses** dans un dossier « [conception](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/tree/main/conception) » du dépôt GitHub : _à distance_
-* **Rédaction du carnet de suivi** avec le travail effectué jusqu'à présent (Yann) : _à distance_
-* **Rédaction du document de cadrage** (Aurélien et Dane), puis envoi d'un e-mail au prof pour dire que la rédaction du document de cadrage est terminée (car on était en retard de quelques jours) : _à distance_
+* **Rédaction du carnet de suivi** (journal de bord que vous lisez actuellement) avec le travail effectué jusqu'à présent (Yann) : _à distance_
+* **Rédaction du [document de cadrage](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/wiki/Document-de-cadrage)** (document qui définit le cadre du projet) (Aurélien et Dane), puis envoi d'un e-mail au prof pour dire que la rédaction du document de cadrage est terminée (car on était en retard de quelques jours) : _à distance_
 * **Remplissage du [document de suivi](https://docs.google.com/spreadsheets/d/1kfIWcXo1O66NmMiAG46p2PEDRUoMo3EK9N1BI2Tdjco)** : liens du dépôt GitHub du projet, du site GitHub Pages, du document de cadrage, de la peer-review du groupe 7 (Yohan et Yann) : _à distance_
 
 ## Difficultés rencontrées
