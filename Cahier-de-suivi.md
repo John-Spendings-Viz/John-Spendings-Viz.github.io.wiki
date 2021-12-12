@@ -82,6 +82,10 @@ Voici le graphique qui apparaît quand on clique sur une catégorie du treemap (
 <img src="https://raw.githubusercontent.com/John-Spendings-Viz/John-Spendings-Viz.github.io/main/conception/esquisses/bestof/esquisse_3.jpg" width="50%" /><br />
 
 * **Création d'une organisation GitHub** afin d'avoir une URL GitHub Pages plus « jolie » : _à distance_
-* **Création du dépôt GitHub** pour héberger le [https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/wiki](wiki), le travail réalisé en commun et les GitHub Pages, puis création d'une première page « [https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/blob/main/index.html](index.html) » afin d'avoir un avertissement de « work in progress » (Yohan) : _à distance_
-* **Rassemblement des différentes esquisses** dans un dossier « [https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/tree/main/conception](conception) » du dépôt GitHub : _à distance_
+* **Création du dépôt GitHub** pour héberger le [wiki](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/wiki), le travail réalisé en commun et les GitHub Pages, puis création d'une première page « [index.html](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/blob/main/index.html) » afin d'avoir un avertissement de « work in progress » (Yohan) : _à distance_
+* **Rassemblement des différentes esquisses** dans un dossier « [conception](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/tree/main/conception) » du dépôt GitHub : _à distance_
+* **Rédaction du carnet de suivi** avec le travail effectué jusqu'à présent (Yann) : _à distance_
+* **Rédaction du document de cadrage** (Aurélien et Dane), puis envoi d'un e-mail au prof pour dire que la rédaction du document de cadrage est terminée (car on était en retard de quelques jours) : _à distance_
+* **Remplissage du [document de suivi](https://docs.google.com/spreadsheets/d/1kfIWcXo1O66NmMiAG46p2PEDRUoMo3EK9N1BI2Tdjco)** : liens du dépôt GitHub du projet, du site GitHub Pages, du document de cadrage, de la peer-review du groupe 7 (Yohan et Yann) : _à distance_
+
 ## Difficultés rencontrées
