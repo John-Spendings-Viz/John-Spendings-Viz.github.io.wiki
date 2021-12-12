@@ -1,5 +1,5 @@
 Test BR  
-Test autre BR <br>
+Test autre BR </br>
 Test sans BR
 Blabla
 # 16/11/21 - 22/11/21 [début du projet]
