@@ -8,7 +8,7 @@
   * covid-19
 
 => Choix du thème des **dépenses quotidiennes, hebdomaires, etc**
-* **Rassemblement de la liste des tâches à effectuer** (Yann) : _à distance_
+* **Rassemblement de la liste des tâches à effectuer** : _à distance_
 * **Analyse individuelle d'une visualisation différente** répondant au thème choisi (dépenses d'une personne) : description et encodage des données, interactions et critique de la représentation : _à distance_
 * **Brainstorming collectif sur le choix des données** : _à distance_
   * quelles données prendre ? _données bancaires d'un membre de l'équipe (anonyme)_
@@ -43,7 +43,7 @@ N/A
 
 # 10/12/21 - 13/12/21 [phases de découverte et de définition du projet]
 ## Tâches réalisées
-* **Rassemblement de la liste des tâches à effectuer** (Yann) : _à distance_
+* **Rassemblement de la liste des tâches à effectuer** : _à distance_
 * **Fin de la mise en commun des questions en « Comment pourrait-on... »** et **regroupement des questions similaires**, puis **vote** (5 minutes) afin d'élire la meilleure question sur laquelle on se concentrera par la suite : _à distance_
   * Les différentes périodes de l’année (Noël, etc) ont-elles un impact sur les dépenses de John ?
   * Quelles sont les dépenses principales de John (toutes catégories confondues) ?
@@ -75,7 +75,7 @@ Ces 2 visualisations nous ont permis d'isoler la **problématique suivante** : *
 
 Nous avions aussi hésité à prendre l'esquisse suivante. Cependant, nous avons trouvé que le treemap était plus parlant.
 <img src="https://raw.githubusercontent.com/John-Spendings-Viz/John-Spendings-Viz.github.io/main/conception/esquisses/yann/esquisses_Yann%20(4).jpg" width="50%" />
-* **[Crazy 8s](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/tree/main/conception/crazy8s)** : Brainstorming individuel (20 minutes) afin de créer au maximum 8 variantes différentes, dessinées sur 2 feuilles A4 pliées en 4, des 2 visualisations précédentes, puis vote des 2 meilleures idées et mise au propre par Yohan (voir ci-après) : _à distance_<br /><br />
+* **[Crazy 8s](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/tree/main/conception/crazy8s)** : Brainstorming individuel (20 minutes) afin de créer au maximum 8 variantes différentes, dessinées sur 2 feuilles A4 pliées en 4, des 2 visualisations précédentes, puis vote des 2 meilleures idées et mise au propre (voir ci-après) : _à distance_<br /><br />
 **Comparaison des dépenses de John avec la moyenne des étudiants (Version 1)**<br />
 <img src="https://raw.githubusercontent.com/John-Spendings-Viz/John-Spendings-Viz.github.io/main/conception/esquisses/bestof/esquisse_1.jpg" width="50%" /><br /><br />
 **Comparaison des dépenses de John avec la moyenne des étudiants (Version 2)**<br />
@@ -85,12 +85,12 @@ Voici le graphique qui apparaît quand on clique sur une catégorie du treemap (
 <img src="https://raw.githubusercontent.com/John-Spendings-Viz/John-Spendings-Viz.github.io/main/conception/esquisses/bestof/esquisse_3.jpg" width="50%" /><br />
 
 * **Création d'une organisation GitHub** afin d'avoir une URL GitHub Pages plus « jolie » : _à distance_
-* **Création du dépôt GitHub** pour héberger le [wiki](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/wiki), le travail réalisé en commun et les GitHub Pages, puis création d'une première page « [index.html](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/blob/main/index.html) » afin d'avoir un avertissement de « work in progress » (Yohan) : _à distance_
+* **Création du dépôt GitHub** pour héberger le [wiki](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/wiki), le travail réalisé en commun et les GitHub Pages, puis création d'une première page « [index.html](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/blob/main/index.html) » afin d'avoir un avertissement de « work in progress » : _à distance_
 * **Rassemblement des différentes esquisses** dans un dossier « [conception](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/tree/main/conception) » du dépôt GitHub : _à distance_
-* **Rédaction du carnet de suivi** (journal de bord que vous lisez actuellement) avec le travail effectué jusqu'à présent (Yann) : _à distance_
-* **Rédaction du [document de cadrage](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/wiki/Document-de-cadrage)** (document qui définit le cadre du projet) (Aurélien et Dane), puis envoi d'un e-mail au prof pour dire que la rédaction du document de cadrage est terminée (car on était en retard de quelques jours) (Yohan) : _à distance_
+* **Rédaction du carnet de suivi** (journal de bord que vous lisez actuellement) avec le travail effectué jusqu'à présent : _à distance_
+* **Rédaction du [document de cadrage](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/wiki/Document-de-cadrage)** (document qui définit le cadre du projet), puis envoi d'un e-mail au prof pour dire que la rédaction du document de cadrage est terminée (car on était en retard de quelques jours) : _à distance_
 * **Rédaction de la [peer-review](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/wiki/Peer-review-du-groupe-7-(consommation-des-donn%C3%A9es-mobiles)) du groupe 7** (consommation des données mobiles) : _à distance_
-* **Remplissage du [document de suivi](https://docs.google.com/spreadsheets/d/1kfIWcXo1O66NmMiAG46p2PEDRUoMo3EK9N1BI2Tdjco)** : liens du dépôt GitHub du projet, du site GitHub Pages, du document de cadrage, de la peer-review du groupe 7 (Yohan et Yann) : _à distance_
+* **Remplissage du [document de suivi](https://docs.google.com/spreadsheets/d/1kfIWcXo1O66NmMiAG46p2PEDRUoMo3EK9N1BI2Tdjco)** : liens du dépôt GitHub du projet, du site GitHub Pages, du document de cadrage, de la peer-review du groupe 7 : _à distance_
 
 ## Difficultés rencontrées
 * **Le projet demande beaucoup d'investissement personnel**, ce qui est compliqué avec les projets des autres matières.
