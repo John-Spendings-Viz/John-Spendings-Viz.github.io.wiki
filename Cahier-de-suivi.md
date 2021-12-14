@@ -102,3 +102,5 @@ Voici le graphique qui apparaît quand on clique sur une catégorie du treemap (
   * Ils proposent de comparer les dépenses selon les mois. C'est intéressant mais nous sommes limités par les données nationales que nous possédons. 
   * Ils proposent de visualiser toutes les catégories sur un même graphe. Il serait en effet intéressant dans l’histogramme, de décomposant chaque bar en des sous-bars de catégories
   * Ils proposent de remplacer la visualisation 3 par un graphe en courbes. Notre inquiétude initial était que nous avons un nombre limité de points (un par mois). Mais sur 3 ans, c'est à dire 36 points, un graphes en secteurs (un secteur par catégorie) serait possible.
+* Discussion pour l'organisation pendant les vacances
+* Discussion des visualisations finales à faire
