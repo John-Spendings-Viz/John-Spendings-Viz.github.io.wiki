@@ -137,7 +137,7 @@ Voici le graphique qui apparaît quand on clique sur une catégorie du treemap (
 * Nous sommes passés à la soutenance du projet pendant 10 min (6min de présentation et 4 min d'amendement par l'encadrant)
 * Nous avons passés en revu les améliorations à apporter au niveau des visualisations et de la page d'accueil (entre autre la "responsivité" si site, le footer, redimensionnement des légendes de l'histogramme, refactoring du projet, modification de la hauteur de l'histogramme, élaboration d'un README.md, amélioration du style des représentation).
 
-#13/01/22 - 21/01/22
+# 13/01/22 - 21/01/22
 * Implémentation des différentes améliorations indiquées
 * Choix du meilleur rendu de la page d'accueil
-
+* Rendu final du projet
