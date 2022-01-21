@@ -4,5 +4,5 @@
 * Aurélien BRESSON (aurelien.bresson@etu.univ-lyon1.fr)
 * Yohan MICHELLAND (yohan.michelland@etu.univ-lyon1.fr)
 
-© Copyright 2022
+**//© Copyright 2022//**
 				
