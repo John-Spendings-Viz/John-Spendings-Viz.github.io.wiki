@@ -104,7 +104,7 @@ Voici le graphique qui apparaît quand on clique sur une catégorie du treemap (
   * Ils proposent de remplacer la visualisation 3 par un graphe en courbes. Notre inquiétude initial était que nous avons un nombre limité de points (un par mois). Mais sur 3 ans, c'est à dire 36 points, un graphes en secteurs (un secteur par catégorie) serait possible.
 * Discussion pour l'organisation pendant les vacances
 * Discussion des visualisations finales à faire
-* Exportation des données de John (Difficultés lors de l'exportation des données : ce sont finalement les données de l'année 2020 et celles de 2021 qui ont pu être récupérées)
+* Exportation des données de John (Difficultés lors de l'exportation des données : ce sont finalement les données de l'année 2021 qui ont pu être récupérées)
 * Elaboration du script de transformation (nettoyage) des données
 
 # 23/12/21 : Début de la phase de d'écriture de code
@@ -115,6 +115,18 @@ Voici le graphique qui apparaît quand on clique sur une catégorie du treemap (
   * Nous travaillions initialement avec plusieurs branches que nous avons par la suite supprimé, pour n'en garder qu'une seule sur laquelle tout le monde travaillerait pour éviter de mettre le projet à jour sur plusieurs branches continuellement.
   * Les données concernant le montant des dépenses ont été modifiées pour que dans un "55,87", la virgule ne soit pas considérée comme un caractère de délimitation. A la place de la virgule, fût donc mis un point "55.87". 
 
-# 29/12/21 
-* **Premier aperçu de la treemap**
+# 29/12/21 - 30/12/2021
+* **Premiers aperçus de la treemap**
 
+# 05/01/22
+* Récupération de la dernière partie des données (celles de 2020)
+* Modification de l'aperçu de la treemap
+
+# 06/01/22 - 07/01/22
+* Discussion avec l'encadrant sur les modèles des visualisations et l'avancée globale du projet
+* Discussion sur le choix des couleurs utilisées pour les visualisations.
+* Modification de la treemap notamment en testant plusieurs couleurs.
+
+# 09/01/22 - 11/02/22
+* Premiers aperçus de l'histogramme
+* Modification du rendu de l'histogramme
