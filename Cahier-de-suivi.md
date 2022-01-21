@@ -126,7 +126,18 @@ Voici le graphique qui apparaît quand on clique sur une catégorie du treemap (
 * Discussion avec l'encadrant sur les modèles des visualisations et l'avancée globale du projet
 * Discussion sur le choix des couleurs utilisées pour les visualisations.
 * Modification de la treemap notamment en testant plusieurs couleurs.
+* Nous avons commencé la modification du fichier index afin d'avoir un rendu plus "joli" de la page d'accueil des visualisations. 
 
 # 09/01/22 - 11/02/22
 * Premiers aperçus de l'histogramme
 * Modification du rendu de l'histogramme
+* Rendu intermédiaire et final de la page d'accueil
+
+# 12/01/22
+* Nous sommes passés à la soutenance du projet pendant 10 min (6min de présentation et 4 min d'amendement par l'encadrant)
+* Nous avons passés en revu les améliorations à apporter au niveau des visualisations et de la page d'accueil (entre autre la "responsivité" si site, le footer, redimensionnement des légendes de l'histogramme, refactoring du projet, modification de la hauteur de l'histogramme, élaboration d'un README.md, amélioration du style des représentation).
+
+#13/01/22 - 21/01/22
+* Implémentation des différentes améliorations indiquées
+* Choix du meilleur rendu de la page d'accueil
+
