@@ -129,6 +129,7 @@ L'exemple de treemap est basé sur une ancienne version de D3.JS. Or, de nombreu
 * **Premiers aperçus de la treemap**
 ![](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/raw/main/conception/treemapv1.png)
 # 05/01/22
+## Tâches réalisées
 * Récupération de la dernière partie des données (celles de 2020)
 * Modification de l'aperçu de la treemap
 
