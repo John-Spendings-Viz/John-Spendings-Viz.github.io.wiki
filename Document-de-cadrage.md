@@ -107,5 +107,6 @@ l'implémentation en D3).
 ![esquisse 1](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/blob/main/conception/esquisses/bestof/esquisse_1.jpg)
 ### Comparaison des dépenses de John avec la moyenne des étudiants (Version 2)
 ![esquisse 2](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/blob/main/conception/esquisses/bestof/esquisse_2.jpg)
+**Note** : Nous n'avons finalement pas implémenté cette 2e treemap car nous avons trouvé qu'elle n'apportait pas d'informations supplémentaires par rapport à la version 1.
 ### Evolution des dépense de John par rapport à la moyenne annuelle
 ![esquisse 3](https://github.com/John-Spendings-Viz/John-Spendings-Viz.github.io/blob/main/conception/esquisses/bestof/esquisse_3.jpg)
