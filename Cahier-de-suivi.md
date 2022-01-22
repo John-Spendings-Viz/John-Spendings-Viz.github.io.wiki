@@ -97,6 +97,7 @@ Voici le graphique qui apparaît quand on clique sur une catégorie du treemap (
 * **Difficulté à trouver des créneaux communs** pour faire les tâches qui doivent mobiliser toute l'équipe (les crazy 8s, etc) ou les réunions de groupe
 
 # 14/12/21 - 21/12/21
+## Tâches réalisées
 * **Analyse de la [peer-review](https://github.com/Chaimaa3o9a/DataViz/wiki/Peer-review_grp7) _en présentiel_**  
   * Les visualisations proposées sont intéressantes, mais il s'agit d'application de gestion des finances, ce qui s'éloigne un peu de notre sujet. Cependant, cela sera utile pour nous inspirer ou comme exemple.
   * Ils proposent de comparer les dépenses selon les mois. C'est intéressant mais nous sommes limités par les données nationales que nous possédons. 
