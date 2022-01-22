@@ -108,7 +108,7 @@ Voici le graphique qui apparaît quand on clique sur une catégorie du treemap (
 * Elaboration du script de transformation (nettoyage) des données
 
 ## Difficultés rencontrées
-* **L'application mobile de la banque de John permet de catégoriser automatiquement les données. Cependant, elle ne permet d'exporter les données qu'à partir d'août 2021. Il faut donc récupérer les données depuis le site Internet de la banque.
+* L'application mobile de la banque de John permet de catégoriser automatiquement les données. Cependant, elle ne permet d'exporter les données qu'à partir d'août 2021. Il faut donc récupérer les données depuis le site Internet de la banque.
 
 # 23/12/21 : Début de la phase d'écriture du code
 ## Tâches réalisées
@@ -143,18 +143,26 @@ Le scraping n'était pas parfait et certaines colonnes étaient en trop.
 * Nous avons commencé à créer le site Internet pour afficher les visualisations. Nous avons décidé de ne pas utiliser de librairie autre que D3.JS afin que cela soit davantage formateur.
 
 # 09/01/22 - 11/02/22
+## Tâches réalisées
 * Premiers aperçus de l'histogramme
 * Modification du rendu de l'histogramme
 * Rendu intermédiaire et final de la page d'accueil
 
 ## Difficultés rencontrées
-* Certains
+* Certains membres du groupe ne sont pas à l'aise avec le JavaScript, ce qui fait que la conception de l'histogramme a pris du temps.
 
 # 12/01/22
-* Nous sommes passés à la soutenance du projet pendant 10 min (6min de présentation et 4 min d'amendement par l'encadrant)
-* Nous avons passés en revu les améliorations à apporter au niveau des visualisations et de la page d'accueil (entre autre la "responsivité" si site, le footer, redimensionnement des légendes de l'histogramme, refactoring du projet, modification de la hauteur de l'histogramme, élaboration d'un README.md, amélioration du style des représentation).
+## Tâches réalisées
+* Nous sommes passés à la soutenance du projet pendant 10 min (6 min de présentation et 4 min de questions-réponses).
+* Après la soutenance, nous avons passé en revue les améliorations à apporter au niveau des visualisations et de la page d'accueil (entre autre la "responsivité" du site, le footer, le redimensionnement des légendes de l'histogramme,le refactoring du projet, la modification de la hauteur de l'histogramme, l'élaboration d'un README.md, l'amélioration du style des visualisations).
 
 # 13/01/22 - 21/01/22
+## Tâches réalisées
 * Implémentation des différentes améliorations indiquées
 * Choix du meilleur rendu de la page d'accueil
-* Rendu final du projet
+* Finalisation du site
+* Finalisation du cahier de suivi
+* Création de miniatures pour le projet
+* Création du README à la racine du projet
+* Pull request sur le site d'A. TABARD afin d'ajouter notre site dans la gallerie des projets
+* Rendu final du projet et relectures
